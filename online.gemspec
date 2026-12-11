@@ -23,6 +23,6 @@ Gem::Specification.new do |s|
   s.rdoc_options = ['--charset=UTF-8']
   s.extra_rdoc_files = ['README.md', 'LICENSE.txt']
   s.add_dependency('openssl', '>=3')
-  s.add_dependency('timeout', '~>0.4')
+  s.add_dependency('timeout', '~>0.6')
   s.metadata['rubygems_mfa_required'] = 'true'
 end
