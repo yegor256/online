@@ -19,9 +19,9 @@ GEM
       bigdecimal
       rexml
     diff-lcs (2.1.0)
-    drb (2.3.0)
-    hashdiff (2.0.0)
-    json (3.3.0)
+    drb (2.3.1)
+    hashdiff (2.0.1)
+    json (3.3.2)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     logger (1.7.0)
